@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/v870_tang_34"
+    android:padding="24dp">
+
+    <!-- Top Title -->
+    <TextView
+        android:id="@+id/welcomeTitle2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:fontFamily="@font/raleway_regular"
+        android:text="Welcome to health care"
+        android:textColor="#143EDB"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Illustration -->
+    <ImageView
+        android:id="@+id/welcomeImage"
+        android:layout_width="300dp"
+        android:layout_height="250dp"
+        android:layout_marginTop="32dp"
+        android:background="@drawable/rounded_white_background"
+        android:contentDescription="App Illustration"
+        android:elevation="4dp"
+        android:padding="12dp"
+        android:scaleType="centerInside"
+        android:src="@mipmap/hospilogo"
+        app:layout_constraintTop_toBottomOf="@id/welcomeTitle2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Subtitle -->
+    <TextView
+        android:id="@+id/welcomeTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your health one tap away"
+        android:textColor="#0A1C59"
+        android:textSize="18sp"
+        android:fontFamily="@font/raleway_regular"
+        android:textStyle="italic"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/welcomeImage"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Get Started Button -->
+    <Button
+        android:id="@+id/getStartedButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="GET STARTED"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:fontFamily="@font/raleway_bold"
+        android:backgroundTint="#1E88E5"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/welcomeTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Language Label -->
+    <TextView
+        android:id="@+id/languageLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Language"
+        android:textColor="#0A1C59"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/raleway_regular"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/getStartedButton"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Language Spinner -->
+    <Spinner
+        android:id="@+id/languageSpinner"
+        android:layout_width="258dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/custom_spinner_background"
+        android:entries="@array/language_options"
+        android:padding="10dp"
+        app:layout_constraintTop_toBottomOf="@id/languageLabel"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Sign-in Text -->
+    <TextView
+        android:id="@+id/loginLink"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Already have an account? Sign in now"
+        android:textColor="#1E88E5"
+        android:textSize="14sp"
+        android:textStyle="italic"
+        android:fontFamily="@font/raleway_italic"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/languageSpinner"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

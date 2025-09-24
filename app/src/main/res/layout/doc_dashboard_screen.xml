@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/v870_tang_34">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/doctorDashboardTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:text="Doctor Dashboard"
+            android:textColor="#0A1C59"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <!-- Profile Card -->
+        <LinearLayout
+            android:id="@+id/cardProfile"
+            style="@style/DashboardRow">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:contentDescription="Profile Icon"
+                android:src="@mipmap/doctoricon_round" />
+
+            <TextView
+                style="@style/DashboardText"
+                android:text="View Profile" />
+        </LinearLayout>
+
+        <!-- Appointments Card -->
+        <LinearLayout
+            android:id="@+id/cardAppointments"
+            style="@style/DashboardRow">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:contentDescription="Appointments Icon"
+                android:src="@mipmap/calendaricon" />
+
+            <TextView
+                style="@style/DashboardText"
+                android:text="Appointments" />
+        </LinearLayout>
+
+        <!-- Create Slot Card -->
+        <LinearLayout
+            android:id="@+id/cardCreateSlot"
+            style="@style/DashboardRow">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:contentDescription="Create Slot Icon"
+                android:src="@android:drawable/ic_input_add" />
+
+            <TextView
+                style="@style/DashboardText"
+                android:text="Create Slot" />
+        </LinearLayout>
+
+
+        <!-- Patients List Card -->
+        <LinearLayout
+            android:id="@+id/cardPatients"
+            style="@style/DashboardRow">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:contentDescription="Patients Icon"
+                android:src="@mipmap/messageicon_round" />
+
+            <TextView
+                style="@style/DashboardText"
+                android:text="Patient List" />
+        </LinearLayout>
+
+        <!-- Logout Card -->
+        <LinearLayout
+            android:id="@+id/cardLogout"
+            style="@style/DashboardRow">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:contentDescription="Logout Icon"
+                android:src="@android:drawable/ic_lock_power_off" />
+
+            <TextView
+                style="@style/DashboardText"
+                android:text="Logout" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

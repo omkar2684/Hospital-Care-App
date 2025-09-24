@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Hospital App</string>
+    <string name="welcome_message">Welcome to Android Internship!</string>
+    <string name="click_me">Click Me</string>
+
+    <string-array name="dummy_appointments">
+        <item>General Checkup</item>
+        <item>Dental Cleaning</item>
+        <item>Cardiology Visit</item>
+    </string-array>
+
+    <string-array name="dummy_medicines">
+        <item>Paracetamol</item>
+        <item>Ibuprofen</item>
+        <item>Vitamin D</item>
+    </string-array>
+
+    <string-array name="dummy_schedule">
+        <item>10:00 AM - General Checkup</item>
+        <item>12:30 PM - Blood Test</item>
+        <item>3:00 PM - Medication Reminder</item>
+    </string-array>
+
+    <string-array name="language_options">
+        <item>English</item>
+        <item>Hindi</item>
+        <item>Marathi</item>
+        <item>Gujarati</item>
+    </string-array>
+
+</resources>
